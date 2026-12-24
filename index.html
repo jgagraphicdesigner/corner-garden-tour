@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#162719">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Corner Garden · House, garden & corner shop</title>
+<meta name="description" content="Compare the house and end lot before and after landscaping. Explore the corner garden and a second design with a small street-facing shop.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Crect width='50' height='50' rx='11' fill='%23213725'/%3E%3Cpath d='M11 38V24A14 14 0 1 1 39 24V38ZM17 37Q16 17 33 16Q33 33 17 37ZM17 37L28 22' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="library" aria-hidden="true">
+ <symbol id="emblem" viewBox="0 0 44 48">
+ <path d="M4 44V22a18 18 0 0 1 36 0v22H4Z" stroke-width="1.7"/>
+ <path d="M14 44C16 32 24 27 29 15M19 33C16 24 19 15 32 11C32 24 28 30 19 33ZM15 40C10 37 8.5 30 10 24Q18 30 15 40ZM18 39Q25 30 35 32Q30 41 18 39Z" stroke-width="1.35"/>
+ </symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.5v15l13-7.5z" fill="currentColor"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M7 5v14M16 5v14" stroke-width="4"/></symbol>
+ <symbol id="back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="bars" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+ <symbol id="save" viewBox="0 0 24 24"><path d="M4 15v5h16v-5M12 3v12m-5-5 5 5 5-5"/></symbol>
+ <symbol id="grip" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></symbol>
+</svg>
+<a class="skip" href="#compare">Skip the slideshow</a>
+<main>
+<section id="overview" class="cover" aria-label="House and garden slideshow" aria-roledescription="carousel">
+ <div class="slides" aria-hidden="true"></div>
+ <header class="sides">
+  <a class="brand" href="#overview"><svg class="logo" aria-hidden="true"><use href="#emblem"/></svg>Corner Garden</a>
+  <nav id="menu" aria-label="Sections">
+   <a href="#compare">Before &amp; after</a>
+   <a href="#shop" class="shopnav">Shop V2</a>
+   <a href="#entrance">Entrance</a>
+   <a href="#gallery">All views</a>
+   <a href="#light">Day &amp; night</a>
+  </nav>
+  <button class="play pill"><svg aria-hidden="true"><use href="#play"/></svg><span>Play tour</span></button>
+  <button class="mobiletoggle" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><svg><use href="#bars"/></svg></button>
+ </header>
+ <div class="hero-body sides">
+  <div class="copy" aria-live="polite" aria-atomic="true">
+   <div class="counter"><span id="current">01</span><span class="track"><i></i></span><span>08</span></div>
+   <h1>The side <em>garden</em></h1>
+   <p id="summary">A path beside the lawn leads to a quiet seat under the palms.</p>
+  </div>
+  <div class="rail">
+   <div class="stepper">
+    <button class="circle prev" aria-label="Previous view"><svg><use href="#back"/></svg></button>
+    <button class="circle next" aria-label="Next view"><svg><use href="#next"/></svg></button>
+   </div>
+   <div class="phone-links"><a href="#compare">Compare</a><a href="#shop">Shop V2</a></div>
+   <div class="thumbs" role="group" aria-label="Choose a view"></div>
+   <button class="wide full" aria-label="Enlarge current view"><svg><use href="#expand"/></svg><span>Full view</span></button>
+  </div>
+ </div>
+</section>
+<section id="compare" class="study sides " aria-labelledby="comparetitle">
+ <div class="study-info">
+  <div class="eyebrow">Site photos · Design study</div>
+  <h2 id="comparetitle">Before <em>&amp; after</em></h2>
+  <p>Choose the house or the end lot, then drag the divider to compare the site photo with the proposed design.</p>
+  <div class="pickers" role="group" aria-label="Comparison subject">
+  <button data-angle="house" aria-pressed="true">House</button><button data-angle="lot" aria-pressed="false">End lot</button>
+  </div>
+  <p class="info-note" aria-live="polite"></p>
+ </div>
+ <div class="compare-holder">
+  <div class="study-frame">
+   <div class="comparison">
+    <img class="proposed" alt="" loading="lazy">
+    <img class="day existing" alt="" loading="lazy">
+    <span class="dlabel">Before</span>
+    <span class="nlabel">After</span>
+    <div class="divider"><span><svg><use href="#grip"/></svg></span></div>
+    <input type="range" min="0" max="100" value="50" aria-label="Amount of the original photo shown">
+   </div>
+   <div class="modes">
+    <div class="modegroup" role="group" aria-label="Comparison presets">
+     <button data-cut="100">Before</button><button data-cut="50">Split</button><button data-cut="0">After</button>
+    </div>
+    <a class="get-render" download aria-label="Save design image" title="Save design image"><svg><use href="#save"/></svg></a>
+    <button class="enlarge" aria-label="Expand comparison" title="Expand comparison"><svg><use href="#expand"/></svg></button>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="shop" class="study sides store" aria-labelledby="shoptitle">
+ <div class="study-info">
+  <div class="eyebrow">V2 · Meat shop &amp; sari-sari store</div>
+  <h2 id="shoptitle">The corner <em>shop</em></h2>
+  <p>Two selling windows share one room. A clear aisle connects the meat counter on the left to the sari-sari store on the right. Staff enter from the garden.</p>
+  <div class="pickers" role="group" aria-label="Store viewpoint">
+  <button data-angle="overhead" aria-pressed="true">From above</button><button data-angle="front" aria-pressed="false">Street view</button><button data-angle="corner" aria-pressed="false">Shopfront</button><button data-angle="inside" aria-pressed="false">Inside</button>
+  </div>
+  <p class="info-note" aria-live="polite"></p>
+ </div>
+ <div class="compare-holder">
+  <div class="study-frame">
+   <div class="comparison">
+    <img class="proposed" alt="" loading="lazy">
+    <img class="day existing" alt="" loading="lazy">
+    <span class="dlabel">V1 · Garden</span>
+    <span class="nlabel">V2 · Shop</span>
+    <div class="divider"><span><svg><use href="#grip"/></svg></span></div>
+    <input type="range" min="0" max="100" value="0" aria-label="Amount of the original garden shown">
+   </div>
+   <div class="modes">
+    <div class="modegroup" role="group" aria-label="Comparison presets">
+     <button data-cut="100">V1 Garden</button><button data-cut="50">Split</button><button data-cut="0">V2 Shop</button>
+    </div>
+    <a class="get-render" download aria-label="Save design image" title="Save design image"><svg><use href="#save"/></svg></a>
+    <button class="enlarge" aria-label="Expand comparison" title="Expand comparison"><svg><use href="#expand"/></svg></button>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="entrance sides" id="entrance" aria-labelledby="entrytitle">
+ <div class="entrycopy">
+  <div class="eyebrow">The entrance</div>
+  <h2 id="entrytitle">At the <em>front door</em></h2>
+  <p>Softly lit steps lead between tall clipped hedges. A small table and a woven chair sit to the left of the blue door, leaving the right side open for the walk to the carport.</p>
+  <div class="choices" role="group" aria-label="Side gate position">
+   <button aria-pressed="true" data-gate="entrance">Gate closed</button>
+   <button aria-pressed="false" data-gate="entrance-open">Gate open</button>
+  </div>
+  <p id="gatenote" aria-live="polite"></p>
+ </div>
+ <button id="gatephoto" class="photo" aria-label="Enlarge entrance view">
+  <img data-src="entrance" loading="lazy" alt="Blue main door, woven chair and closed black side gate">
+  <span class="zoom"><svg><use href="#expand"/></svg></span>
+ </button>
+</section>
+<section class="collection sides" id="gallery" aria-labelledby="collectiontitle">
+ <div class="eyebrow">V1 · Garden tour</div>
+ <div class="heading">
+  <h2 id="collectiontitle">Garden <em>&amp; house</em></h2>
+  <div class="filters" role="group" aria-label="Filter the views">
+   <button aria-pressed="true" data-filter="all">All</button>
+   <button aria-pressed="false" data-filter="house">House</button>
+   <button aria-pressed="false" data-filter="garden">Garden</button>
+   <button aria-pressed="false" data-filter="wall">Boundary</button>
+  </div>
+ </div>
+ <div class="gallery" aria-live="polite"></div>
+</section>
+<section class="lighting sides" id="light" aria-labelledby="lighttitle">
+ <div class="dayinfo">
+  <div><div class="eyebrow">Garden lighting</div><h2 id="lighttitle">Day <em>&amp; night</em></h2></div>
+  <p>Drag the divider to see how low path lights trace the stepping stones and warm light picks out the branches of the frangipani.</p>
+ </div>
+ <div class="comparison">
+  <img data-src="evening" alt="Garden at dusk with warm lights along the path" loading="lazy">
+  <img class="day" data-src="garden" alt="Garden under the afternoon sun" loading="lazy">
+  <span class="dlabel">Daylight</span><span class="nlabel">Evening</span>
+  <div class="divider"><span><svg><use href="#grip"/></svg></span></div>
+  <input type="range" min="0" max="100" value="50" aria-label="Proportion of the daylight view" aria-valuetext="50% daylight, 50% evening">
+ </div>
+</section>
+</main>
+<footer class="sides">
+ <a class="brand" href="#overview"><svg class="logo"><use href="#emblem"/></svg>Corner Garden</a>
+ <p>The proposals are AI visualizations for the right-hand home. V1 shows the garden with its front wall cut away in the lawn views. V2 adds the shop. Dimensions and clearances are approximate.</p>
+ <a href="#overview" class="toplink">Back to top</a>
+</footer>
+<dialog id="enlarged" aria-label="Large comparison">
+ <div class="bigwrap"><div class="bigbar"><span></span><button class="circle close-compare" aria-label="Close comparison" autofocus><svg><use href="#close"/></svg></button></div><div class="bigslot"></div></div>
+</dialog>
+<dialog id="viewer" aria-labelledby="vtitle">
+ <div class="modal">
+  <div class="vhead"><span id="count"></span>
+   <a class="save" download aria-label="Save this image"><svg><use href="#save"/></svg><span>Save image</span></a>
+   <button class="close circle" autofocus aria-label="Close full view"><svg><use href="#close"/></svg></button>
+  </div>
+  <div class="stage">
+   <button class="prev circle" aria-label="Previous image"><svg><use href="#back"/></svg></button>
+   <div class="frame"><img id="big" alt=""></div>
+   <button class="next circle" aria-label="Next image"><svg><use href="#next"/></svg></button>
+  </div>
+  <div class="bottom">
+   <div aria-live="polite"><h3 id="vtitle"></h3><p class="detail"></p></div>
+   <button class="gate pill" hidden>Show gate open</button>
+  </div>
+ </div>
+</dialog>
+<noscript>This tour needs JavaScript turned on to display the images.</noscript>
+<script src="app.js"></script>
+</body></html>
