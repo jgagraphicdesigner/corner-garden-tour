@@ -151,9 +151,9 @@ const options={
  house:['before-house','front','Street photo of the right-hand home and bare front yard','Proposed hedges, steps, driveway gate and garden wall','The right-hand home is the project. The street photo was edited with AI to remove people and obscure the motorcycle plate.'],
  lot:['before-lot','garden','Unlandscaped end lot beside the carport','Lawn with stepping stones, bench, palms and flowering tree','The proposed view leaves out the front wall so you can see the path, lawn and planting.'],
  overhead:['overhead','shop-overhead','Garden and vented perimeter wall from above','A deeper dual storefront beside the driveway with a short pine at the back right','The shop takes up the front strip of lawn. A short pine stays in the back-right corner, and the path leads to the rear door.'],
- front:['front','shop-front','Street view with the garden wall','Street view with the meat shop and sari-sari store','The driveway stays clear. Both shops serve customers from the street under a shared awning.'],
- corner:['corner','shop-corner','Vented front wall at the corner','Meat display and a separate sari-sari service hatch beside the post','A refrigerated meat case sits on the left. A small opening in the grille serves customers on the right.'],
- inside:[null,'shop-inside','','Roof-off view of one continuous aisle between the rear garden entrance and two service counters','The rear door opens onto a shared aisle behind both counters. The sink and shelves stay along the walls. Check the aisle width and equipment depth on site.']
+ front:['front','shop-front','Street view with the garden wall','Street view with the meat shop and sari-sari store','The black roof trim lines up with the steel over the driveway. Both shops face the street under a shared canopy.'],
+ corner:['corner','shop-corner','Vented front wall at the corner','Meat display and a separate sari-sari service hatch beside the post','The refrigerated display is on the left. Beside the grocery window, the glass entry gives a view of the children’s clothing rail.'],
+ inside:[null,'shop-inside','','Cutaway showing an L-shaped meat room, sink on the left and open doorway onto the rear aisle','The sink is inside the meat shop on the left. An open doorway at the right end of the partition leads to the rear aisle and garden exit.']
 };
 const big=$('#enlarged');let returnTo,restoreFocus;
 all('.study').forEach(section=>{
@@ -193,8 +193,13 @@ big.onclose=()=>{
  returnTo.append(big.querySelector('.study-frame'));
  returnTo.style.height='';restoreFocus.focus({preventScroll:true});
 };
-if(location.hash==='#inside'){
- $('#shop [data-angle="inside"]').click();
- requestAnimationFrame(()=>$('#shop').scrollIntoView({behavior:'instant'}));
+function linkedView(){
+ const view={'#inside':'inside','#storefront':'corner','#street':'front','#shop':'overhead','#lot':'lot','#house':'house'}[location.hash];
+ if(!view)return;
+ const btn=$('[data-angle="'+view+'"]');
+ btn.click();
+ requestAnimationFrame(()=>btn.closest('section').scrollIntoView({behavior:'instant'}));
 }
+window.addEventListener('hashchange',linkedView);
+linkedView();
 
